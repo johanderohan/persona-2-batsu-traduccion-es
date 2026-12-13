@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.1](../../releases/tag/v1.1)**.
+Última versión: **[v1.2](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.2) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -42,29 +42,26 @@ Se quedan como en el original:
 
 ### Comprobaciones y trabajo pendiente
 
-Se ha probado en emulador desde una partida nueva hasta la redacción de *Coolest*:
+Los siete mapas se leen y descomprimen completos desde el disco traducido. Falta confirmar en partida que el mapa aparece al salir de Seven's.
 
-- La pregunta sobre los datos de *Tsumi*, la tarjeta de memoria y el prólogo.
-- La escena del santuario, la reunión del Nuevo Orden Mundial y la redacción de Kismet.
-- El menú de campo, objetos, opciones, guardar y cargar partida.
+En Beetle PSX se probó la v1.2 desde el arranque hasta el prólogo. En una escena de prueba se mostraron cuatro diálogos del instituto y tres menús de contacto.
 
-Además, cada archivo modificado se comprueba al construir: los textos caben en su sitio,
-los guiones no superan la memoria disponible y los archivos de contacto se releen enteros
-tras reconstruirlos. El parche se ha aplicado sobre el BIN japonés original y el resultado se
-ha comparado byte a byte con la imagen probada.
+Se midieron ocho conversaciones y los textos fijos de los 193 menús de cuatro opciones. La longitud de los nombres que inserta el juego puede variar.
 
-**No se ha jugado una partida completa** ni se ha probado en consola real. Los combates, el
-contacto con demonios, la Velvet Room, los mapas de la ciudad y el resto de la historia no se
-han recorrido en las pruebas. La traducción y su revisión se han hecho con asistencia de IA,
-sin revisores humanos independientes. Si encuentras un error, abre una incidencia con una
-captura.
+La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendientes una partida completa, la revisión humana independiente y las pruebas en consola real.
 
-En la v1.1 se ha revisado todo el texto: se han traducido los textos que faltaban, se han
-corregido erratas y se ha unificado la terminología con la de *Persona 2: Tsumi*. Los mapas de
-las mazmorras y de la ciudad y los demás textos añadidos se han comprobado en los datos del
-disco, pero todavía no dentro de una partida.
+En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.2 (13-12-2026)
+
+- Se corrige la lectura incompleta de los siete mapas de distrito, probable causa de la pantalla negra al salir del instituto.
+- Se ajustan los diálogos del instituto para que las últimas frases se lean dentro del cuadro.
+- Se acortan respuestas en 116 menús de contacto con demonios para evitar que se solapen las columnas.
+- Los policías usan el nombre JOKER en las siete réplicas donde lo llamaban «Comodín».
+
+### Versiones anteriores
 
 - **v1.1** (25-09-2026):
   - Se traducen los nombres de zonas y salas del mapa de las mazmorras y los rótulos del mapa
@@ -100,8 +97,8 @@ disco, pero todavía no dentro de una partida.
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`8451eb2c4c12426f6fa5804ec9181d0a`** (v1.1)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.2.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`7bc59bf7b1b4b891ae24f7585a7a0535`** (v1.2)
    y 754.761.504 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -114,6 +111,8 @@ disco, pero todavía no dentro de una partida.
 7. Carga el CUE en tu emulador y empieza una partida nueva.
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
+
+SHA-256 del parche v1.2 — `31785e17a01a80dfe9af3156e72a7f16d0cbd7af834545fde3fc7f738780737c`
 
 ## Aviso
 
