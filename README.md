@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.2](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.2) · En revisión**.
+Última versión: **[v1.3](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.3) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -42,17 +42,27 @@ Se quedan como en el original:
 
 ### Comprobaciones y trabajo pendiente
 
-Los siete mapas se leen y descomprimen completos desde el disco traducido. Falta confirmar en partida que el mapa aparece al salir de Seven's.
+Los siete mapas se leen y descomprimen completos desde el disco traducido. Un jugador confirmó que los mapas ya cargaban en la v1.2.
 
-En Beetle PSX se probó la v1.2 desde el arranque hasta el prólogo. En una escena de prueba se mostraron cuatro diálogos del instituto y tres menús de contacto.
+Se probó el arranque en Beetle PSX hasta el prólogo. En una escena de diagnóstico se mostraron seis conversaciones de Rengedai, las opciones de Igor, el rumor de Toro y la indicación del mes. Las zonas correspondientes no se recorrieron en partida.
 
-Se midieron ocho conversaciones y los textos fijos de los 193 menús de cuatro opciones. La longitud de los nombres que inserta el juego puede variar.
+Se verificaron los 59 mensajes de rumores y se midieron los rótulos de análisis en el disco. Queda comprobar la separación de esos rótulos en el propio menú.
+
+No se ha podido reproducir el espacio adicional tras «Suou» con el apellido predeterminado.
 
 La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendientes una partida completa, la revisión humana independiente y las pruebas en consola real.
 
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.3 (15-12-2026)
+
+- Los diálogos de Rengedai ya caben en el cuadro al hablar con la anciana de Alaya, el Aristócrata del Sushi y el Caballero silencioso.
+- Se ajustan los textos de Ulala, Baofu y el joven de la perfumería. Se añaden pausas en 117 fragmentos para evitar que las líneas se salgan por abajo.
+- Se acortan 35 rumores, incluido el de Toro sobre las cartas mágicas del Castillo del Tiempo.
+- La fan de Wang Long indica que se puede escribir el mes del 1 al 12. Se corrige «polisía» por «policía».
+- Se acortan los títulos de Igor y varios rótulos del análisis de demonios y Personas.
 
 ### v1.2 (13-12-2026)
 
@@ -97,8 +107,8 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.2.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`7bc59bf7b1b4b891ae24f7585a7a0535`** (v1.2)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.3.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`f595638fdd12986d4680cdd4a0279b6e`** (v1.3)
    y 754.761.504 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -112,7 +122,7 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.2 — `31785e17a01a80dfe9af3156e72a7f16d0cbd7af834545fde3fc7f738780737c`
+SHA-256 del parche v1.3 — `066a80faa91daf914579a53e6bb579177784b88bfd7069791d21063dedf76d67`
 
 ## Aviso
 
