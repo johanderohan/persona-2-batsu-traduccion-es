@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.3](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.3) · En revisión**.
+Última versión: **[v1.4](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.4) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -44,7 +44,9 @@ Se quedan como en el original:
 
 Los siete mapas se leen y descomprimen completos desde el disco traducido. Un jugador confirmó que los mapas ya cargaban en la v1.2.
 
-Se probó el arranque en Beetle PSX hasta el prólogo. En una escena de diagnóstico se mostraron seis conversaciones de Rengedai, las opciones de Igor, el rumor de Toro y la indicación del mes. Las zonas correspondientes no se recorrieron en partida.
+Las rutinas de lectura del juego, ejecutadas en un entorno de prueba, detectaron fallos en la v1.3 al cargar las tres presentaciones y los datos de sonido de Kinnara. En la v1.4 pasaron las pruebas de lectura de 164 presentaciones y 256 grupos de contacto.
+
+En Beetle PSX se probó el arranque y se mostraron textos de la v1.4 en el prólogo mediante una prueba de diagnóstico. Queda confirmar en una partida normal la invocación en la Velvet Room y el encuentro con Kinnara, Mo Shoboo y Cockatrice.
 
 Se verificaron los 59 mensajes de rumores y se midieron los rótulos de análisis en el disco. Queda comprobar la separación de esos rótulos en el propio menú.
 
@@ -55,6 +57,14 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.4 (16-12-2026)
+
+- Se corrige la carga de la invocación de Poltergeist en la Velvet Room y del contacto con Kinnara en combate.
+- También se corrigen las presentaciones de Fuuma Kotarou y Tenjiku Tokubei y se evita que las cabeceras de contacto queden partidas entre sectores.
+- Se eliminan prefijos como «Objeto/», «Tarot/» y «Técnica/» de descripciones y mensajes de recompensa.
+- Se acortan las respuestas sobre el contenido de la caja y se corrige la puntuación de dos mensajes de cartas.
+- Se revisan las concordancias de Xaphan, Igor, Trish y Baofu, y el texto del museo tras el incendio.
 
 ### v1.3 (15-12-2026)
 
@@ -107,8 +117,8 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.3.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`f595638fdd12986d4680cdd4a0279b6e`** (v1.3)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.4.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`43b3d853c32571b179d2ff942f900874`** (v1.4)
    y 754.761.504 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -122,7 +132,7 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.3 — `066a80faa91daf914579a53e6bb579177784b88bfd7069791d21063dedf76d67`
+SHA-256 del parche v1.4 — `6511c926a7bf8edbffbc541bd6dddb5952a9cb297da470a03490fed35b62dcd5`
 
 ## Aviso
 
