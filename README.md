@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.4](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.4) · En revisión**.
+Última versión: **[v1.5](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.5) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -38,7 +38,7 @@ Se quedan como en el original:
 
 - El logotipo, «PRESS ANY BUTTON», el menú del título y demás rótulos gráficos en inglés
   («SAVE», «LOAD», «CONFIGURATION MENU», «FILE», «TIME»…).
-- Los vídeos, incluido el aviso de ficción del principio.
+- Los vídeos. El aviso de ficción previo al prólogo ya se muestra en castellano.
 
 ### Comprobaciones y trabajo pendiente
 
@@ -50,13 +50,20 @@ En Beetle PSX se probó el arranque y se mostraron textos de la v1.4 en el pról
 
 Se verificaron los 59 mensajes de rumores y se midieron los rótulos de análisis en el disco. Queda comprobar la separación de esos rótulos en el propio menú.
 
-No se ha podido reproducir el espacio adicional tras «Suou» con el apellido predeterminado.
+En Beetle PSX se verificaron el aviso inicial y el prólogo. En una escena de diagnóstico se probaron las ramas de acierto y error del Jugador empedernido, los diálogos revisados y el apellido importado. Queda comprobar en partida la entrega del encargo y el proceso completo de importación.
 
 La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendientes una partida completa, la revisión humana independiente y las pruebas en consola real.
 
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.5 (20-12-2026)
+
+- El Jugador empedernido ya reconoce Gonzo, Gonzou y Satsuma en la misión de búsqueda de personas.
+- Se ajustan las comprobaciones de nombres alternativos en otras búsquedas y el espacio tras «Suou» al importar nombres de Innocent Sin.
+- Se traduce el aviso de ficción del inicio y se acorta la cartela del despacho del comisario en Konan.
+- Se recupera el nombre del hablante en continuaciones de diálogo y se corrigen las frases sobre el Dragón Amarillo, los zapatos, Sugimoto y la operación Yiqing.
 
 ### v1.4 (16-12-2026)
 
@@ -117,9 +124,9 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.4.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`43b3d853c32571b179d2ff942f900874`** (v1.4)
-   y 754.761.504 bytes (es algo más grande que el original).
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.5.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`1c1ca3be5cd4819aefcb522bee933c29`** (v1.5)
+   y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
    ```
@@ -132,7 +139,7 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.4 — `6511c926a7bf8edbffbc541bd6dddb5952a9cb297da470a03490fed35b62dcd5`
+SHA-256 del parche v1.5 — `957dc420e57be97a3f0883c09d3932e3a11b9f77526b8110230513001e50dd46`
 
 ## Aviso
 
