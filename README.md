@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.5](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.5) · En revisión**.
+Última versión: **[v1.6](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.6) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -57,6 +57,12 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.6
+
+- Se da más margen a 32 diálogos del inicio y se acorta la pregunta sobre la importación de datos de Tsumi.
+- En Opciones se separan los números de los nombres de los fondos. Se acortan los rótulos «Dragón» y «Jack en B/N».
+- Se ha probado la transferencia de una partida de Tsumi 1.7 en Beetle PSX. Los nombres importados se conservan al guardar y volver a cargar en Batsu.
 
 ### v1.5 (20-12-2026)
 
@@ -124,8 +130,8 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.5.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`1c1ca3be5cd4819aefcb522bee933c29`** (v1.5)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.6.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`29dbad623478c552004693b0e22356d9`** (v1.6)
    y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -139,7 +145,7 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.5 — `957dc420e57be97a3f0883c09d3932e3a11b9f77526b8110230513001e50dd46`
+SHA-256 del parche v1.6 — `31a72d28ab8db6b840284caad90ad63216fbb301546d965ac730560ee1eb20b2`
 
 ## Aviso
 
