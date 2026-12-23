@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.6](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.6) · En revisión**.
+Última versión: **[v1.7](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.7) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -57,6 +57,13 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.7
+
+- Se añaden los signos de apertura en cinco exclamaciones de Ellie y la tilde de «menú».
+- En la joyería, «Coste de fabricación» pasa a «Coste» para dejar espacio al precio.
+- Shogo aclara que el jefe quiere que herede su local de sushi.
+- Ulala se refiere al chico del comité de disciplina en el refugio.
 
 ### v1.6
 
@@ -130,8 +137,8 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.6.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`29dbad623478c552004693b0e22356d9`** (v1.6)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.7.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`59d280d6aa0a7385b06cafb637dc8744`** (v1.7)
    y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -145,7 +152,7 @@ En versiones anteriores también se probaron el menú de campo y el guardado y l
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.6 — `31a72d28ab8db6b840284caad90ad63216fbb301546d965ac730560ee1eb20b2`
+SHA-256 del parche v1.7 — `d8db3eebe9c9472e874cc1a5e6890178b186311e296408e261f1c86e486374f2`
 
 ## Aviso
 
