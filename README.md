@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.10](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.10) · En revisión**.
+Última versión: **[v1.11](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.11) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -57,6 +57,14 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.11
+
+- Se corrige el solape de la tercera respuesta al hablar con Taranis y otros demonios sobre el daño a la naturaleza.
+- Se unifica la escritura de Wang Long en 19 textos.
+- Se corrigen la frase del gato negro y los signos de exclamación de Ellie, Trish y el hombre con aire de erudito, entre otros.
+
+En Beetle PSX se han comprobado las respuestas y los diálogos en una ventana de prueba del prólogo. Se ha cargado una partida anterior y se ha guardado en un segundo archivo, que se recuperó al reiniciar. Falta repetir las conversaciones en sus escenas originales y probar en consola.
 
 ### v1.10
 
@@ -156,8 +164,8 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.10.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`98da1f342f892d1e6dd29cba107fe957`** (v1.10)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.11.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`8ffb9bb5b0d7bc6aeca5f53888d1f316`** (v1.11)
    y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -171,7 +179,7 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.10 — `19ea991278ffd6c9bd2f01591e29cda4215a7d9162d1e0ee473861e07746f39c`
+SHA-256 del parche v1.11 — `dd0094f005fca13030ac98b2b368ed1544b85f109a6bb76cc8da85ce4521ff2a`
 
 ## Aviso
 
