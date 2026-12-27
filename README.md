@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.9](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.9) · En revisión**.
+Última versión: **[v1.10](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.10) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -57,6 +57,13 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.10
+
+- Se alinean los comandos del menú de campo en dos columnas, incluido el acceso a Opciones.
+- El menú de Opciones y el submenú de memoria del cursor usan las mismas columnas. Se ajustan los encabezados de Fondos y Mensajes y se traduce el título de Opciones.
+
+En Beetle PSX se han revisado el acceso desde el menú de campo, las opciones de giro, la memoria del cursor y los diez fondos. Se ha cargado una partida anterior, se ha guardado en otro archivo y se ha vuelto a cargar tras reiniciar.
 
 ### v1.9
 
@@ -149,8 +156,8 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.9.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`b5cfd9bf205c7b3ccce135f65e7c3e03`** (v1.9)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.10.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`98da1f342f892d1e6dd29cba107fe957`** (v1.10)
    y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -164,7 +171,7 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.9 — `d908721ac23d5859e278d1829fe9393137c33b69921db22f684c55c1d2626aa5`
+SHA-256 del parche v1.10 — `19ea991278ffd6c9bd2f01591e29cda4215a7d9162d1e0ee473861e07746f39c`
 
 ## Aviso
 
