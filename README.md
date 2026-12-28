@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.11](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.11) · En revisión**.
+Última versión: **[v1.12](https://github.com/johanderohan/persona-2-batsu-traduccion-es/releases/tag/v1.12) · En revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -57,6 +57,14 @@ La traducción y las pruebas se han hecho con asistencia de IA. Quedan pendiente
 En versiones anteriores también se probaron el menú de campo y el guardado y la carga en Kismet.
 
 ## Cambios
+
+### v1.12
+
+- Corregido el bloqueo al leer el borrador de circular en la planta B2 de la fábrica.
+- Se evitan otros dos fallos de lectura en un aviso y un diálogo de Katsuya.
+- Se acorta el rótulo de la parte trasera del auditorio en el parque Aoba y se revisan frases de Ellie, Baofu y el diseñador de joyas.
+
+Se probaron los 249 bloques de eventos comunes con la rutina de lectura del juego en un emulador de CPU. En la 1.11 fallaban tres, incluido el borrador. En la 1.12 se leen los 249. El texto se comprobó en una ventana de prueba de Beetle PSX. Falta recorrer la fábrica y probar la puerta en una partida normal.
 
 ### v1.11
 
@@ -164,8 +172,8 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.11.xdelta "Persona 2 - Batsu (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`8ffb9bb5b0d7bc6aeca5f53888d1f316`** (v1.11)
+   - **Linux / macOS**: `xdelta3 -d -s "original.bin" Persona.2.Batsu.ES.v1.12.xdelta "Persona 2 - Batsu (ES).bin"`
+5. Comprueba que el BIN resultante tiene el MD5 **`3976a70ba16fea1c576628328fbc6d08`** (v1.12)
    y 754.763.856 bytes (es algo más grande que el original).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Batsu (ES).cue`:
 
@@ -179,7 +187,7 @@ Conserva una copia de la tarjeta y carga desde el juego. Queda pendiente comprob
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.11 — `dd0094f005fca13030ac98b2b368ed1544b85f109a6bb76cc8da85ce4521ff2a`
+SHA-256 del parche v1.12 — `8cb02c8a1d039b21fef5afe4f7c8864b1a2970c2295c15e74bc64399162ece01`
 
 ## Aviso
 
